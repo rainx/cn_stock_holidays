@@ -1,5 +1,7 @@
 # cn_stock_holidays
 
+**2027 年沪深日历为预测数据。** `2.1.8rc1` 采用通达信预测安排，待 12 月 25 日以沪深交易所公告核验；2027 年港股为官方确认数据。可显式安装 `pip install cn-stock-holidays==2.1.8rc1`（或 `uv pip install cn-stock-holidays==2.1.8rc1`）。默认包升级通常不包含预发布版本；直接下载 GitHub main 或调用远程同步则已包含预测日期。
+
 ![CI Status](https://github.com/rainx/cn_stock_holidays/actions/workflows/ci.yml/badge.svg)
 
 一个全面的 Python 包，为中国大陆（沪深）和香港股票交易所提供节假日数据。该包为需要确定交易日的金融应用程序提供可靠的数据源和实用工具库。

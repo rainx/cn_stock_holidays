@@ -11,8 +11,14 @@ publishes via the existing Trusted Publisher. No GitHub schedule is required.
 3. Obtain original SSE/SZSE annual closure notices and HKEX **securities market**
    circulars, including amendments. Compare complete date sets. Government holidays
    or a third-party forecast alone do not establish an exchange calendar.
-4. Update only verified markets. If a source is missing or conflicts, report the
-   missing market explicitly; do not label a partial release a complete annual update.
+4. November 23: mainland forecasts from TDX may be published ONLY in a PEP 440
+   prerelease (for example 2.1.8rc1), with explicit provisional source metadata,
+   README and bilingual Changelog notices. Hong Kong needs official confirmation.
+   December 25: compare the complete mainland calendar against both SSE and SZSE
+   official annual notices and amendments. If identical, publish the corresponding
+   final version without changing dates; if different, correct dates and tests first.
+   Missing or conflicting official notices block final promotion. Never relabel an
+   existing PyPI upload. A final promotion is a new release even without date changes.
    Keep official source URLs and year-specific full/half-day fixtures in docs.
    Preserve unverified historical years rather than applying today's rules backwards.
 5. Add regression tests for full-year sets and changed trading-day behavior.
@@ -31,7 +37,7 @@ publishes via the existing Trusted Publisher. No GitHub schedule is required.
    the successful CI build artifacts, then install that version from PyPI in a clean
    temporary environment outside the checkout. Verify installed version, both data
    files, and changed API behavior. Only then report publishing as verified.
-10. No changed data means no new version. Report pending official announcements,
+10. No changed data means no new version, except provisional-to-final promotion. Report pending official announcements,
     unresolved historical coverage, failed checks and failed publication accurately.
 
 ## 2026-11-23 run
@@ -42,3 +48,18 @@ The 2024 and 2025 records required corrections; 2026 already matched. The offici
 still displays 2026 and no SSE/SZSE 2027 annual notice was found. TDX already lists
 2027 mainland dates, but these were deliberately not promoted to verified data.
 Hong Kong years before 2024 have not been comprehensively re-audited.
+
+
+## Two-stage policy adopted 2026-11-23
+
+The maintainer explicitly authorized TDX mainland forecasts in November prereleases.
+`docs/mainland-calendar-2027.json` stores the provisional dates and source records.
+The November release is 2.1.8rc1; its intended official successor is 2.1.8 (choose a
+new unused final version if intervening releases occupy it). Compare calendar dates,
+not binary package hashes, when deciding whether the official calendar differs.
+Finalization must set status to confirmed and record both official source URLs.
+Do not replace historical dates unless backed by evidence. Retain forecast records
+for comparison. Main-branch raw downloads and existing remote sync expose forecast
+data immediately; default pip upgrades normally continue to use stable releases.
+Both annual Agent runs are scheduled at 09:00 Asia/Shanghai. If December 25 notices
+are unavailable, report incomplete verification and retain prerelease status.

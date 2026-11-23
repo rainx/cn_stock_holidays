@@ -1,5 +1,7 @@
 # cn_stock_holidays
 
+**2027 mainland calendar: provisional.** Version `2.1.8rc1` uses TDX forecasts pending SSE/SZSE verification on December 25. Hong Kong 2027 is officially confirmed. Opt in with `pip install cn-stock-holidays==2.1.8rc1` (or `uv pip install cn-stock-holidays==2.1.8rc1`). Default package upgrades generally exclude prereleases. Raw GitHub main downloads and remote synchronization already include the provisional mainland dates.
+
 ![CI Status](https://github.com/rainx/cn_stock_holidays/actions/workflows/ci.yml/badge.svg)
 
 A comprehensive Python package providing China stock exchange holiday data for both Shanghai/Shenzhen (SHSZ) and Hong Kong (HKEX) markets. This package serves as a reliable data source and utility library for financial applications that need to determine trading days.

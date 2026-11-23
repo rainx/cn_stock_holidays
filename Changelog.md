@@ -1,5 +1,9 @@
 # Changelog
 
+## cn-stock-holidays 2.1.8rc1 (2026-11-23)
+
+Add 18 provisional mainland stock-market holidays for 2027 from TDX. These dates are forecasts pending SSE/SZSE confirmation. Official verification is scheduled for December 25; publish 2.1.8 after verification even if dates match, or correct dates before that final release. Hong Kong 2027 remains officially verified. Remote synchronization from GitHub main also receives these provisional dates.
+
 ## cn-stock-holidays 2.1.7 (2026-11-23)
 
 Correct Hong Kong 2024–2025 full-day closures and half-day trading against HKEX securities circulars. Verify 2026 and add the official 2027 Hong Kong calendar (13 full-day closures, 3 half-days). Mainland 2027 is pending official SSE/SZSE confirmation and is not included. Earlier Hong Kong years have not been re-audited.
