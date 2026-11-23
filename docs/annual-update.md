@@ -54,7 +54,8 @@ Hong Kong years before 2024 have not been comprehensively re-audited.
 
 The maintainer explicitly authorized TDX mainland forecasts in November prereleases.
 `docs/mainland-calendar-2027.json` stores the provisional dates and source records.
-The November release is 2.1.8rc1; its intended official successor is 2.1.8 (choose a
+The latest November release is 2.1.8rc2 (Hong Kong half-day neighbor-query fix);
+its intended official successor is 2.1.8 (choose a
 new unused final version if intervening releases occupy it). Compare calendar dates,
 not binary package hashes, when deciding whether the official calendar differs.
 Finalization must set status to confirmed and record both official source URLs.
@@ -63,3 +64,7 @@ for comparison. Main-branch raw downloads and existing remote sync expose foreca
 data immediately; default pip upgrades normally continue to use stable releases.
 Both annual Agent runs are scheduled at 09:00 Asia/Shanghai. If December 25 notices
 are unavailable, report incomplete verification and retain prerelease status.
+
+The December verification must include full-year previous/next trading-day checks
+for both markets, including half-day sessions and date/datetime inputs, as covered
+by tests/trading_day_neighbors_test.py.

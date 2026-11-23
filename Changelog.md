@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## cn-stock-holidays 2.1.8rc2 (2026-11-23)
 
 Fix Hong Kong previous/next trading-day queries skipping half-day sessions. Bind both queries to the half-day-aware Hong Kong predicate; shared helpers and mainland calendars are unchanged.
 
