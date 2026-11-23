@@ -264,3 +264,8 @@ uv run mypy cn_stock_holidays/
 - [GitHub 仓库](https://github.com/rainx/cn_stock_holidays)
 - [PyPI 包](https://pypi.org/project/cn-stock-holidays/)
 - [UV 包管理器](https://github.com/astral-sh/uv)
+
+
+## Calendar maintenance / 日历维护
+
+See [Agent-operated annual update procedure](docs/annual-update.md) for source verification, release acceptance and current coverage limitations.

@@ -1,0 +1,99 @@
+{
+  "2024": {
+    "source": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2023/ce_SEHK_CT_079_2023.pdf",
+    "holidays": [
+      "20240101",
+      "20240212",
+      "20240213",
+      "20240329",
+      "20240401",
+      "20240404",
+      "20240501",
+      "20240515",
+      "20240610",
+      "20240701",
+      "20240918",
+      "20241001",
+      "20241011",
+      "20241225",
+      "20241226"
+    ],
+    "half_days": [
+      "20240209",
+      "20241224",
+      "20241231"
+    ]
+  },
+  "2025": {
+    "source": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2024/ce_SEHK_CT_063_2024.pdf",
+    "holidays": [
+      "20250101",
+      "20250129",
+      "20250130",
+      "20250131",
+      "20250404",
+      "20250418",
+      "20250421",
+      "20250501",
+      "20250505",
+      "20250701",
+      "20251001",
+      "20251007",
+      "20251029",
+      "20251225",
+      "20251226"
+    ],
+    "half_days": [
+      "20250128",
+      "20251224",
+      "20251231"
+    ]
+  },
+  "2026": {
+    "source": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2025/ce_SEHK_CT_075_2025.pdf",
+    "holidays": [
+      "20260101",
+      "20260217",
+      "20260218",
+      "20260219",
+      "20260403",
+      "20260406",
+      "20260407",
+      "20260501",
+      "20260525",
+      "20260619",
+      "20260701",
+      "20261001",
+      "20261019",
+      "20261225"
+    ],
+    "half_days": [
+      "20260216",
+      "20261224",
+      "20261231"
+    ]
+  },
+  "2027": {
+    "source": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_077_2026.pdf",
+    "holidays": [
+      "20270101",
+      "20270208",
+      "20270209",
+      "20270326",
+      "20270329",
+      "20270405",
+      "20270513",
+      "20270609",
+      "20270701",
+      "20270916",
+      "20271001",
+      "20271008",
+      "20271227"
+    ],
+    "half_days": [
+      "20270205",
+      "20271224",
+      "20271231"
+    ]
+  }
+}

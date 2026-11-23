@@ -329,3 +329,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [GitHub Repository](https://github.com/rainx/cn_stock_holidays)
 - [PyPI Package](https://pypi.org/project/cn-stock-holidays/)
 - [UV Package Manager](https://github.com/astral-sh/uv)
+
+
+## Calendar maintenance / 日历维护
+
+See [Agent-operated annual update procedure](docs/annual-update.md) for source verification, release acceptance and current coverage limitations.

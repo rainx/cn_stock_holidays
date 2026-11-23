@@ -1,5 +1,9 @@
 # Changelog
 
+## cn-stock-holidays 2.1.7 (2026-11-23)
+
+Correct Hong Kong 2024–2025 full-day closures and half-day trading against HKEX securities circulars. Verify 2026 and add the official 2027 Hong Kong calendar (13 full-day closures, 3 half-days). Mainland 2027 is pending official SSE/SZSE confirmation and is not included. Earlier Hong Kong years have not been re-audited.
+
 Versions follow Semantic Versioning (<major>.<minor>.<patch>).
 
 ## cn-stock-holidays 2.1.5 (2025-12-07)
