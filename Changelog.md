@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+Fix Hong Kong previous/next trading-day queries skipping half-day sessions. Bind both queries to the half-day-aware Hong Kong predicate; shared helpers and mainland calendars are unchanged.
+
 ## cn-stock-holidays 2.1.8rc1 (2026-11-23)
 
 Add 18 provisional mainland stock-market holidays for 2027 from TDX. These dates are forecasts pending SSE/SZSE confirmation. Official verification is scheduled for December 25; publish 2.1.8 after verification even if dates match, or correct dates before that final release. Hong Kong 2027 remains officially verified. Remote synchronization from GitHub main also receives these provisional dates.

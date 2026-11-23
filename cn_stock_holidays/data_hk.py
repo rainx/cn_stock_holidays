@@ -36,9 +36,6 @@ check_expired = meta_check_expired(get_cached=get_cached)
 sync_data = meta_sync_data(
     check_expired=check_expired, get_remote_and_cache=get_remote_and_cache
 )
-is_trading_day = meta_is_trading_day(get_cached=get_cached)
-previous_trading_day = meta_previous_trading_day(is_trading_day=is_trading_day)
-next_trading_day = meta_next_trading_day(is_trading_day=is_trading_day)
 
 # Half-day trading functions
 get_remote_and_cache_with_half_day = meta_get_remote_and_cache_with_half_day(
@@ -75,6 +72,10 @@ def is_trading_day(dt):
 
 
 is_trading_day.cache_clear = lambda: get_cached_with_half_day.cache_clear()
+
+# Bind neighbor queries only after the half-day-aware predicate is defined.
+previous_trading_day = meta_previous_trading_day(is_trading_day=is_trading_day)
+next_trading_day = meta_next_trading_day(is_trading_day=is_trading_day)
 
 
 # Override trading_days_between for HK to treat both normal and half-day trading days as trading days
