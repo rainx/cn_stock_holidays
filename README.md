@@ -1,6 +1,6 @@
 # cn_stock_holidays
 
-**2027 mainland calendar: provisional.** Version `2.1.8rc2` uses TDX forecasts pending SSE/SZSE verification on December 25. Hong Kong 2027 is officially confirmed. Opt in with `pip install cn-stock-holidays==2.1.8rc2` (or `uv pip install cn-stock-holidays==2.1.8rc2`). Default package upgrades generally exclude prereleases. Raw GitHub main downloads and remote synchronization already include the provisional mainland dates.
+**2027 calendars officially verified.** Version `2.1.8` confirms mainland dates against both SSE and SZSE annual notices; all 18 forecast closure dates match. Hong Kong includes 13 full-day closures and 3 half-days confirmed by HKEX. Install with `pip install -U cn-stock-holidays` or `uv pip install -U cn-stock-holidays`.
 
 ![CI Status](https://github.com/rainx/cn_stock_holidays/actions/workflows/ci.yml/badge.svg)
 

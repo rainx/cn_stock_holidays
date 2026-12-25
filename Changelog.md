@@ -1,5 +1,9 @@
 # Changelog
 
+## cn-stock-holidays 2.1.8 (2026-12-25)
+
+Promote RC2 to stable after independently verifying all 2027 mainland closures against SSE and SZSE official notices dated December 23. All 18 dates match the TDX forecast; no calendar data changes. Rechecked HKEX 2027 securities calendar (13 closures, 3 half-days), retaining the half-day neighbor-query fix.
+
 ## cn-stock-holidays 2.1.8rc2 (2026-11-23)
 
 Fix Hong Kong previous/next trading-day queries skipping half-day sessions. Bind both queries to the half-day-aware Hong Kong predicate; shared helpers and mainland calendars are unchanged.

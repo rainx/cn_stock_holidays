@@ -68,3 +68,14 @@ are unavailable, report incomplete verification and retain prerelease status.
 The December verification must include full-year previous/next trading-day checks
 for both markets, including half-day sessions and date/datetime inputs, as covered
 by tests/trading_day_neighbors_test.py.
+
+
+## 2026-12-25 official verification
+
+SSE and SZSE annual notices published December 23 were parsed independently.
+Both yield the same 18 weekday closures as the saved November TDX forecast:
+no added or removed dates. HKEX 2027 original securities circular was rechecked
+and still matches 13 closures and 3 half-days; no revisions were found in this check.
+Version 2.1.8 promotes RC2 to stable without changing either calendar data file.
+Source hashes, closure excerpts, expanded ranges and comparisons are retained in
+docs/mainland-calendar-2027.json. Earlier HK history before 2024 remains unaudited.

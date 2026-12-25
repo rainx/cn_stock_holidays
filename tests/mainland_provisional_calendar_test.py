@@ -1,4 +1,4 @@
-"""TDX forecast regression fixture, pending official exchange confirmation."""
+"""2027 calendar verified against both official exchange notices."""
 
 import datetime
 import json
@@ -11,6 +11,15 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def test_mainland_2027_source_dates() -> None:
     record = json.loads((ROOT / "docs/mainland-calendar-2027.json").read_text())
+    assert record["status"] == "confirmed"
+    assert {source["exchange"] for source in record["official_sources"]} == {
+        "SSE",
+        "SZSE",
+    }
+    assert all(
+        source["holidays"] == record["holidays"]
+        for source in record["official_sources"]
+    )
     expected = {
         datetime.datetime.strptime(value, "%Y%m%d").date()
         for value in record["holidays"]
